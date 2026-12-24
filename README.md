@@ -2,7 +2,7 @@
 
 **A little universe of starlight, memories, and music.**
 
-[Open the interactive experience](https://fanghui2026.github.io/christmas-memories/)
+[Open the interactive experience](https://cfanghui.github.io/christmas-memories/)
 
 [Hand gesture guide](#hand-gesture-guide) | [Customize photos and music](#make-it-your-own)
 
@@ -10,13 +10,13 @@
 
 | Evergreen | Rose Quartz |
 | :---: | :---: |
-| [![Evergreen particle Christmas tree](https://github.com/user-attachments/assets/149a53a0-4d5c-4766-9f18-66ee70caa1cf)](https://fanghui2026.github.io/christmas-memories/) | [![Rose Quartz particle Christmas tree](https://github.com/user-attachments/assets/25996b37-8562-43d3-bf89-0e235f62a03f)](https://fanghui2026.github.io/christmas-memories/) |
+| [![Evergreen particle Christmas tree](https://github.com/user-attachments/assets/149a53a0-4d5c-4766-9f18-66ee70caa1cf)](https://cfanghui.github.io/christmas-memories/) | [![Rose Quartz particle Christmas tree](https://github.com/user-attachments/assets/25996b37-8562-43d3-bf89-0e235f62a03f)](https://cfanghui.github.io/christmas-memories/) |
 | **Northern Lights** | **Champagne** |
-| [![Northern Lights particle Christmas tree](https://github.com/user-attachments/assets/268a55d5-53c1-481f-9faa-d09b6badbeb1)](https://fanghui2026.github.io/christmas-memories/) | [![Champagne particle Christmas tree](https://github.com/user-attachments/assets/45e2d059-f17b-4523-84c1-4b7b5d4975d7)](https://fanghui2026.github.io/christmas-memories/) |
+| [![Northern Lights particle Christmas tree](https://github.com/user-attachments/assets/268a55d5-53c1-481f-9faa-d09b6badbeb1)](https://cfanghui.github.io/christmas-memories/) | [![Champagne particle Christmas tree](https://github.com/user-attachments/assets/45e2d059-f17b-4523-84c1-4b7b5d4975d7)](https://cfanghui.github.io/christmas-memories/) |
 
 ## Memory galaxy
 
-[![Rose Quartz memory galaxy with floating watercolor photographs](https://github.com/user-attachments/assets/857fe202-ff54-4244-86a9-690a9c70fbf4)](https://fanghui2026.github.io/christmas-memories/)
+[![Rose Quartz memory galaxy with floating watercolor photographs](https://github.com/user-attachments/assets/857fe202-ff54-4244-86a9-690a9c70fbf4)](https://cfanghui.github.io/christmas-memories/)
 
 *Click any image to open the interactive experience.*
 
@@ -43,7 +43,7 @@ Christmas Memories is an interactive 3D digital artwork built with Three.js and 
 
 ## Try it
 
-Open the [live website](https://fanghui2026.github.io/christmas-memories/) in a modern browser with WebGL support. Chrome is recommended. No installation, GitHub account, or Python server is required to view this public edition.
+Open the [live website](https://cfanghui.github.io/christmas-memories/) in a modern browser with WebGL support. Chrome is recommended. No installation, GitHub account, or Python server is required to view this public edition.
 
 ### Hand gesture guide
 
