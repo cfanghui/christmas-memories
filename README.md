@@ -4,6 +4,9 @@
 
 [Open the interactive experience](https://fanghui2026.github.io/christmas-memories/)
 
+[![Christmas Memories - Champagne Christmas tree and interactive controls](https://github.com/user-attachments/assets/c9bdb03d-a342-4e62-8793-2ea52ffaec6f)](https://fanghui2026.github.io/christmas-memories/)
+
+
 Christmas Memories is an interactive 3D digital artwork built with Three.js and GLSL. Thousands of luminous particles gather into a Christmas tree, drift into a three-dimensional galaxy, and reveal pictures from a collection of memories. The experience combines responsive visuals with optional camera-based hand gestures and a gentle Christmas soundtrack.
 
 ## Features
