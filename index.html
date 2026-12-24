@@ -100,6 +100,8 @@ body[data-theme=champagne]{--accent:#ffe3ac;--accent2:#f4b965;--sky1:#3b2819;--s
 
 /* Public display: no course masthead or personal attribution. */
 @media(min-width:901px){.greeting{top:46%;transform:translateY(-50%);max-height:calc(100vh - 160px)}}
+ .dock-wrap{bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+.site-credit{position:absolute;bottom:calc(4px + env(safe-area-inset-bottom,0px));left:0;width:100%;text-align:center;color:#b1b9ba;font:12px/16px sans-serif;pointer-events:none;z-index:9}
 </style>
 </head>
 <body data-theme="emerald">
@@ -141,6 +143,7 @@ body[data-theme=champagne]{--accent:#ffe3ac;--accent2:#f4b965;--sky1:#3b2819;--s
     <section class="camera-panel" id="cameraPanel" hidden><div class="camera-frame"><video id="cameraVideo" autoplay playsinline muted></video><canvas id="handCanvas"></canvas><div id="gestureLamp"><i></i><span>Detecting hand</span></div></div></section>
   </aside>
   <div class="cursor-guide" id="gestureCursor" hidden><i></i></div>
+  <footer class="site-credit">© 2026 Cao Fanghui</footer>
   <div class="dock-wrap">
     <div class="dock" role="toolbar" aria-label="Tree controls">
       <div class="theme-picker" aria-label="Color themes"><span class="dock-label" id="themeLabel">Evergreen</span><div class="swatches">
