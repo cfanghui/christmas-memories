@@ -4,6 +4,8 @@
 
 [Open the interactive experience](https://fanghui2026.github.io/christmas-memories/)
 
+[Hand gesture guide](#hand-gesture-guide) | [Customize photos and music](#make-it-your-own)
+
 ## Four color themes
 
 | Evergreen | Rose Quartz |
@@ -43,22 +45,45 @@ Christmas Memories is an interactive 3D digital artwork built with Three.js and 
 
 Open the [live website](https://fanghui2026.github.io/christmas-memories/) in a modern browser with WebGL support. Chrome is recommended. No installation, GitHub account, or Python server is required to view this public edition.
 
+### Hand gesture guide
+
+**Control the Christmas tree with your hands!**
+
+1. Click **Enable camera** in the Hand gestures panel.
+2. Allow camera access when your browser asks for permission.
+3. Hold one hand clearly in view of the camera and try the gestures below.
+
+| Hand gesture | What happens | Keyboard alternative |
+| --- | --- | :---: |
+| Closed fist | Gather the stars into the Christmas tree | `T` |
+| Open palm | Transform the tree into a galaxy | `G` or `S` |
+| Move your open palm | Rotate the galaxy in 3D | Drag with the mouse |
+| Pinch your thumb and index finger | Reveal a memory photo | `P` |
+
+For best results, keep your hand visible and use good lighting. Click **Disable camera** whenever you want to stop hand tracking. The first use requires an internet connection to download the MediaPipe model and runtime resources. Camera access is optional; keyboard and pointer controls remain available.
+
+### Make it your own
+
+**You can use your own photos and music!**
+
+- **Add your photos:** Click **Add your photos** on the main screen, or open **Album** and choose **Add photos**. Select images from your device and use **My photos** in the album to view your personal collection. Click a star or a floating photo card to reveal a linked image.
+- **Add your music:** Click **Add music** to choose an audio file from your device. Use **Music** to play or pause it, or press `Shift+M` to choose a track.
+- **Choose your colors:** Use the four theme swatches to change the tree and galaxy palette.
+
+Your selected photos and music stay in your browser session; they are not uploaded to the repository. The included watercolor album and Christmas soundtrack are available if you prefer to explore without adding files.
+
+### Other controls
+
 | Control | Action |
 | --- | --- |
-| Closed fist / T | Gather particles into the tree |
-| Open palm / G or S | Switch to Galaxy mode |
-| Move an open palm | Rotate the galaxy |
-| Pinch thumb and index finger / P | Open a memory |
 | Drag | Rotate the view |
 | Scroll or pinch | Zoom |
 | Click a star or photo card | Reveal a linked picture |
-| M | Play or pause music |
-| Shift+M | Select your own audio file |
-| R | Toggle auto-rotation |
-| H | Hide or restore the interface |
-| Escape | Close a dialog or restore the interface |
-
-Camera gestures are optional. Click **Enable camera** and grant browser permission. The first use of hand tracking requires an internet connection to download the MediaPipe model and runtime resources. Keyboard and pointer controls remain available without the camera.
+| `M` | Play or pause music |
+| `Shift+M` | Select your own audio file |
+| `R` | Toggle auto-rotation |
+| `H` | Hide or restore the interface |
+| `Escape` | Close a dialog or restore the interface |
 
 ## Demo artwork
 
