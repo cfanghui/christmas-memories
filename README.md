@@ -4,7 +4,28 @@
 
 [Open the interactive experience](https://fanghui2026.github.io/christmas-memories/)
 
-[![Christmas Memories - Champagne Christmas tree and interactive controls](https://github.com/user-attachments/assets/c9bdb03d-a342-4e62-8793-2ea52ffaec6f)](https://fanghui2026.github.io/christmas-memories/)
+## Four color themes
+
+| Evergreen | Rose Quartz |
+| :---: | :---: |
+| [![Evergreen particle Christmas tree](https://github.com/user-attachments/assets/149a53a0-4d5c-4766-9f18-66ee70caa1cf)](https://fanghui2026.github.io/christmas-memories/) | [![Rose Quartz particle Christmas tree](https://github.com/user-attachments/assets/25996b37-8562-43d3-bf89-0e235f62a03f)](https://fanghui2026.github.io/christmas-memories/) |
+| **Northern Lights** | **Champagne** |
+| [![Northern Lights particle Christmas tree](https://github.com/user-attachments/assets/268a55d5-53c1-481f-9faa-d09b6badbeb1)](https://fanghui2026.github.io/christmas-memories/) | [![Champagne particle Christmas tree](https://github.com/user-attachments/assets/45e2d059-f17b-4523-84c1-4b7b5d4975d7)](https://fanghui2026.github.io/christmas-memories/) |
+
+## Memory galaxy
+
+[![Rose Quartz memory galaxy with floating watercolor photographs](https://github.com/user-attachments/assets/857fe202-ff54-4244-86a9-690a9c70fbf4)](https://fanghui2026.github.io/christmas-memories/)
+
+*Click any image to open the interactive experience.*
+
+
+
+
+
+
+
+
+
 
 
 Christmas Memories is an interactive 3D digital artwork built with Three.js and GLSL. Thousands of luminous particles gather into a Christmas tree, drift into a three-dimensional galaxy, and reveal pictures from a collection of memories. The experience combines responsive visuals with optional camera-based hand gestures and a gentle Christmas soundtrack.
